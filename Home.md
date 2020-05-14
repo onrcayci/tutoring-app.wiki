@@ -7,31 +7,31 @@ Group 7 is working on the 'Student' perspective of a tutoring application. This 
 ## Deliverable 1 
 
 
-[Requirements](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Requirements) 
+[Requirements](https://github.com/ocayci1/tutoring-app/wiki/Requirements) 
 
-[Domain Model](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Domain-Model)
+[Domain Model](https://github.com/ocayci1/tutoring-app/wiki/Domain-Model)
 
-[Use Cases](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Use-Cases) 
+[Use Cases](https://github.com/ocayci1/tutoring-app/wiki/Use-Cases) 
 
-[Meetings](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Meeting-Minutes)
+[Meetings](https://github.com/ocayci1/tutoring-app/wiki/Meeting-Minutes)
 
 ## Deliverable 2
 
-[RESTful Service Endpoints Documentation](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/RESTful-Service-Endpoints)
+[RESTful Service Endpoints Documentation](https://github.com/ocayci1/tutoring-app/wiki/RESTful-Service-Endpoints)
 
-[Quality Assurance Plan](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Quality-Assurance-Plan)
+[Quality Assurance Plan](https://github.com/ocayci1/tutoring-app/wiki/Quality-Assurance-Plan)
 
-[Test Tracking](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Test-Tracking)
+[Test Tracking](https://github.com/ocayci1/tutoring-app/wiki/Test-Tracking)
 
-[Meetings](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Meeting-Minutes-for-Deliverable-2)
+[Meetings](https://github.com/ocayci1/tutoring-app/wiki/Meeting-Minutes-for-Deliverable-2)
 
 ## Deliverable 3
 
-[Architecture Model](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Architecture-Model)
+[Architecture Model](https://github.com/ocayci1/tutoring-app/wiki/Architecture-Model)
 
-[Meetings](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Meeting-Minutes-for-Deliverable-3)
+[Meetings](https://github.com/ocayci1/tutoring-app/wiki/Meeting-Minutes-for-Deliverable-3)
 
 ## Deliverable 4
-[User Documentation](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/User-Documentation)
+[User Documentation](https://github.com/ocayci1/tutoring-app/wiki/User-Documentation)
 
-[Meetings](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Meeting-Minutes-for-Deliverable-4)
+[Meetings](https://github.com/ocayci1/tutoring-app/wiki/Meeting-Minutes-for-Deliverable-4)
