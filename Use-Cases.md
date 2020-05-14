@@ -4,20 +4,20 @@
 
 Before the student has made the booking, these are the use cases.
 
-![Use Case Diagram 1 - Before the Booking : Before the student has made the booking, these are the use cases.](https://github.com/McGill-ECSE321-Fall2019/project-group-7/blob/master/Images/Before%20Booking.jpg)
+![Use Case Diagram 1 - Before the Booking : Before the student has made the booking, these are the use cases.](https://github.com/ocayci1/tutoring-app/blob/master/Images/Before%20Booking.jpg)
 
 ### Use Case Diagram 2 - Booking Confirmation : 
 
 Use cases that occur once student requested booking.
 
-![Use Case Diagram 2 - Booking Confirmation : Use cases that occur once student requested booking.](https://github.com/McGill-ECSE321-Fall2019/project-group-7/blob/master/Images/Booking%20Confirmation.jpg)
+![Use Case Diagram 2 - Booking Confirmation : Use cases that occur once student requested booking.](https://github.com/ocayci1/tutoring-app/blob/master/Images/Booking%20Confirmation.jpg)
 
 
 ### Use Case Diagram 3 - After the Booking : 
 
 Once the booking has been made and confirmed, these are the use cases.
 
-![Use Case Diagram 3 - After the Booking : Once the booking has been made and confirmed, these are the use cases.](https://github.com/McGill-ECSE321-Fall2019/project-group-7/blob/master/Images/After%20Booking.jpg)
+![Use Case Diagram 3 - After the Booking : Once the booking has been made and confirmed, these are the use cases.](https://github.com/ocayci1/tutoring-app/blob/master/Images/After%20Booking.jpg)
 
 # Use Case Descriptions and Flows
 
