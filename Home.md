@@ -1,6 +1,6 @@
 # Home
 
-Welcome to the project-group-7 wiki!
+Welcome to the Group 7 wiki!
 
 Group 7 is working on the 'Student' perspective of a tutoring application. This wiki documents the overall structure of our project (model, requirements, use cases), our deliverables and our meeting minutes.
 
