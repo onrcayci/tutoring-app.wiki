@@ -13,7 +13,7 @@ Group 7 is working on the 'Student' perspective of a tutoring application. This 
 
 [Use Cases](https://github.com/ocayci1/tutoring-app/wiki/Use-Cases) 
 
-[Meetings](https://github.com/ocayci1/tutoring-app/wiki/Meeting-Minutes)
+[Meetings](https://github.com/ocayci1/tutoring-app/wiki/Meeting-Minutes-for-Deliverable-1)
 
 ## Deliverable 2
 
