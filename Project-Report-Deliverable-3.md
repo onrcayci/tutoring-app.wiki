@@ -1,0 +1,5 @@
+The following is our report for deliverable 3 of the project. It links to the main tasks for this sprint, with brief descriptions.
+
+[Architecture Model](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Architecture-Model): A model of the various components (Frontend - Backend - Persistence) that compose the system, including their relationships. Our design decisions were stated under this section and can be viewed from [Heroku Frontend App](http://ecse321project-frontend-3217.herokuapp.com).
+
+[Meetings](https://github.com/McGill-ECSE321-Fall2019/project-group-7/wiki/Meeting-Minutes-for-Deliverable-3): We met two times for Deliverable 3. In the first meeting, we primarily focused on issue and general task assignment. In addition, we designed the Frontend View and discussed how to apply necessary details and the connections between the pages. In the second meeting, each member asked their question relevant to their assigned tasks and tried to solved last errors.
